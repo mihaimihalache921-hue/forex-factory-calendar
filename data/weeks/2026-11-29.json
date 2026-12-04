@@ -6,7 +6,7 @@
     "2026-11-29",
     "2026-12-04"
   ],
-  "fetched_at_utc": "2026-12-03T08:10:39+00:00",
+  "fetched_at_utc": "2026-12-04T08:07:38+00:00",
   "events": [
     {
       "title": "OPEC-JMMC Meetings",
@@ -695,14 +695,6 @@
       "impact": "Low",
       "forecast": "1.5%",
       "previous": "2.5%"
-    },
-    {
-      "title": "French 10-y Bond Auction",
-      "country": "EUR",
-      "date": "2026-12-03T05:18:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
     },
     {
       "title": "Challenger Job Cuts y/y",
