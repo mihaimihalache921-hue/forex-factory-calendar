@@ -6,7 +6,7 @@
     "2026-12-06",
     "2026-12-11"
   ],
-  "fetched_at_utc": "2026-12-08T02:32:20+00:00",
+  "fetched_at_utc": "2026-12-08T19:00:56+00:00",
   "events": [
     {
       "title": "ANZ Job Advertisements m/m",
@@ -203,7 +203,7 @@
     {
       "title": "Trade Balance",
       "country": "CNY",
-      "date": "2026-12-07T22:03:00-05:00",
+      "date": "2026-12-07T21:30:00-05:00",
       "impact": "Low",
       "forecast": "810B",
       "previous": "713B"
@@ -211,7 +211,7 @@
     {
       "title": "USD-Denominated Trade Balance",
       "country": "CNY",
-      "date": "2026-12-07T22:04:00-05:00",
+      "date": "2026-12-07T21:30:00-05:00",
       "impact": "Low",
       "forecast": "120.4B",
       "previous": "105.3B"
@@ -283,7 +283,7 @@
     {
       "title": "10-y Bond Auction",
       "country": "GBP",
-      "date": "2026-12-08T05:33:00-05:00",
+      "date": "2026-12-08T05:02:00-05:00",
       "impact": "Low",
       "forecast": "",
       "previous": "5.27|3.4"
@@ -299,18 +299,18 @@
     {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
-      "date": "2026-12-08T08:15:00-05:00",
+      "date": "2026-12-08T08:14:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": ""
+      "previous": "21.0K"
     },
     {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
-      "date": "2026-12-08T08:16:00-05:00",
+      "date": "2026-12-08T08:15:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "21.0K"
+      "previous": "16.5K"
     },
     {
       "title": "Trade Balance",
@@ -343,6 +343,14 @@
       "impact": "Low",
       "forecast": "-119.3B",
       "previous": "-105.0B"
+    },
+    {
+      "title": "Treasury Sec Bessent Speaks",
+      "country": "USD",
+      "date": "2026-12-08T09:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "10-y Bond Auction",
@@ -493,7 +501,7 @@
       "country": "USD",
       "date": "2026-12-09T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "1.5M",
       "previous": "3.3M"
     },
     {
