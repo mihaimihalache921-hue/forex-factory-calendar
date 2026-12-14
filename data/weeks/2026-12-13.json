@@ -6,7 +6,7 @@
     "2026-12-13",
     "2026-12-18"
   ],
-  "fetched_at_utc": "2026-12-13T22:12:15+00:00",
+  "fetched_at_utc": "2026-12-14T14:51:25+00:00",
   "events": [
     {
       "title": "BusinessNZ Services Index",
@@ -59,7 +59,7 @@
     {
       "title": "M2 Money Supply y/y",
       "country": "CNY",
-      "date": "2026-12-14T04:03:00-05:00",
+      "date": "2026-12-14T04:02:00-05:00",
       "impact": "Low",
       "forecast": "7.1%",
       "previous": "7.1%"
@@ -67,7 +67,7 @@
     {
       "title": "New Loans",
       "country": "CNY",
-      "date": "2026-12-14T04:03:00-05:00",
+      "date": "2026-12-14T04:02:00-05:00",
       "impact": "Low",
       "forecast": "220B",
       "previous": "-100B"
@@ -95,14 +95,6 @@
       "impact": "High",
       "forecast": "1.9%",
       "previous": "1.8%"
-    },
-    {
-      "title": "Common CPI y/y",
-      "country": "CAD",
-      "date": "2026-12-14T08:30:00-05:00",
-      "impact": "Medium",
-      "forecast": "2.6%",
-      "previous": "2.5%"
     },
     {
       "title": "Core CPI m/m",
