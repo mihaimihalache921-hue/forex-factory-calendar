@@ -6,7 +6,7 @@
     "2026-12-13",
     "2026-12-18"
   ],
-  "fetched_at_utc": "2026-12-17T06:32:52+00:00",
+  "fetched_at_utc": "2026-12-17T13:43:48+00:00",
   "events": [
     {
       "title": "BusinessNZ Services Index",
@@ -809,14 +809,6 @@
       "previous": "0.3%"
     },
     {
-      "title": "NHPI m/m",
-      "country": "CAD",
-      "date": "2026-12-17T08:30:00-05:00",
-      "impact": "Low",
-      "forecast": "-0.1%",
-      "previous": "-0.2%"
-    },
-    {
       "title": "RMPI m/m",
       "country": "CAD",
       "date": "2026-12-17T08:30:00-05:00",
@@ -871,6 +863,14 @@
       "impact": "High",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "NHPI m/m",
+      "country": "CAD",
+      "date": "2026-12-17T09:35:00-05:00",
+      "impact": "Low",
+      "forecast": "-0.1%",
+      "previous": "-0.2%"
     },
     {
       "title": "Pending Home Sales m/m",
