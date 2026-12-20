@@ -1,13 +1,14 @@
 {
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-  "last_success_utc": "2026-12-20T05:36:29+00:00",
-  "week_start_source_timezone": "2026-12-13",
-  "week_file": "data/weeks/2026-12-13.json",
-  "event_count": 131,
+  "last_success_utc": "2026-12-20T12:49:52+00:00",
+  "week_start_source_timezone": "2026-12-20",
+  "week_file": "data/weeks/2026-12-20.json",
+  "event_count": 49,
   "impact_counts": {
-    "Low": 96,
-    "High": 21,
-    "Medium": 14
+    "Low": 32,
+    "Medium": 3,
+    "High": 4,
+    "Holiday": 10
   },
   "note": "Cached public source feed; not a verification of a trade or of economic-calendar completion."
 }
