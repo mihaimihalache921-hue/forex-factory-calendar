@@ -1,11 +1,11 @@
 {
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-  "last_success_utc": "2026-12-22T14:34:27+00:00",
+  "last_success_utc": "2026-12-22T23:30:46+00:00",
   "week_start_source_timezone": "2026-12-20",
   "week_file": "data/weeks/2026-12-20.json",
-  "event_count": 50,
+  "event_count": 51,
   "impact_counts": {
-    "Low": 33,
+    "Low": 34,
     "Medium": 3,
     "High": 4,
     "Holiday": 10
