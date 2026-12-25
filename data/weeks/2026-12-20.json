@@ -6,7 +6,7 @@
     "2026-12-20",
     "2026-12-25"
   ],
-  "fetched_at_utc": "2026-12-24T19:13:12+00:00",
+  "fetched_at_utc": "2026-12-25T18:58:09+00:00",
   "events": [
     {
       "title": "Private Sector Credit m/m",
@@ -369,14 +369,6 @@
       "previous": ""
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-25T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%"
-    },
-    {
       "title": "German Bank Holiday",
       "country": "EUR",
       "date": "2026-12-25T02:02:00-05:00",
@@ -399,6 +391,14 @@
       "impact": "Holiday",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-25T04:00:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%"
     },
     {
       "title": "Bank Holiday",
