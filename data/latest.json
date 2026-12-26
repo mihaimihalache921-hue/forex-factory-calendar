@@ -1,6 +1,6 @@
 {
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-  "last_success_utc": "2026-12-26T06:35:45+00:00",
+  "last_success_utc": "2026-12-26T13:43:14+00:00",
   "week_start_source_timezone": "2026-12-20",
   "week_file": "data/weeks/2026-12-20.json",
   "event_count": 51,
