@@ -4,9 +4,9 @@
   "week_end_source_timezone": "2027-01-02",
   "dates_in_feed": [
     "2026-12-27",
-    "2027-01-01"
+    "2027-01-02"
   ],
-  "fetched_at_utc": "2027-01-01T20:27:03+00:00",
+  "fetched_at_utc": "2027-01-02T07:02:44+00:00",
   "events": [
     {
       "title": "Bank Holiday",
@@ -309,6 +309,14 @@
       "country": "USD",
       "date": "2027-01-01T08:00:00-05:00",
       "impact": "Holiday",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2027-01-02T09:00:00-05:00",
+      "impact": "Medium",
       "forecast": "",
       "previous": ""
     }
